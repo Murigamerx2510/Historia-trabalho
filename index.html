@@ -138,4 +138,5 @@ function addBubble(text,who){const d=document.createElement("div");d.className="
 function reply(text){const hit=knowledge.find(([re])=>re.test(text));if(hit)return hit[1];return "Boa pergunta! Posso explicar os principais tópicos do trabalho: causas e nacionalismos, Paz Armada, alianças, Sarajevo, guerra de movimento e trincheiras, tecnologias, papel das mulheres, entrada dos EUA, saída da Rússia, 14 Pontos de Wilson, Versalhes e consequências. Tente perguntar usando um desses assuntos."; }
 function sendChat(text){if(!text.trim())return;addBubble(text,"user");$("chatinput").value="";setTimeout(()=>addBubble(reply(text),"assistant"),250)}
 $("chatform").addEventListener("submit",e=>{e.preventDefault();sendChat($("chatinput").value)});document.querySelectorAll(".ai-hints button").forEach(b=>b.addEventListener("click",()=>sendChat(b.dataset.q)));
-</script></body></html>
+</script><!-- apresentação com imagens históricas: novembro de 2026 -->
+</body></html>
