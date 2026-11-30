@@ -13,11 +13,13 @@ Site educativo interativo sobre a Primeira Guerra Mundial, feito em HTML, CSS e 
 Abra `index.html` em um navegador ou publique o repositório com GitHub Pages.
 
 ## Publicar com GitHub Pages
-1. Abra Settings do repositório.
-2. Entre em Pages.
-3. Em Build and deployment, escolha Deploy from a branch.
-4. Selecione a branch `main` e a pasta `/(root)`.
-5. Salve e aguarde o GitHub publicar o site.
+A publicação é automatizada pelo GitHub Actions usando o arquivo `.github/workflows/pages.yml`.
+
+1. Em Settings → Pages, escolha **GitHub Actions** como Source.
+2. Em Settings → Actions → General, permita que Actions execute workflows e use as permissões necessárias.
+3. Cada atualização na branch `main` dispara uma nova publicação.
+4. Acompanhe o resultado na aba **Actions** do repositório.
+
 
 ## Sobre o tutor
 O tutor desta versão usa uma base local de respostas por assunto. Ele não é um modelo generativo conectado a uma API. Para adicionar IA generativa, conecte um backend seguro a um provedor de IA e mantenha as chaves fora do código público.
